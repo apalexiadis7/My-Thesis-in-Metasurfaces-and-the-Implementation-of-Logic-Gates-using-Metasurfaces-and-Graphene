@@ -1,0 +1,5 @@
+This thesis investigates the use of metasurfaces for the design of logic gates. More specifically, the primary objective is the implementation of an XNOR logic gate, where the dynamic response is introduced through the utilization of graphene. The analysis is based on electromagnetic simulations of single and double ring structures (CRA/CSA) using Ansys HFSS software. The results include BIC modes, field distributions for the visualization of both these modes and the structural chirality, circular dichroism analysis, and the demonstration of the device's functionality as a logic gate. The findings of this research highlight the significant potential of metasurfaces in modern photonic technology, demonstrating that the proposed structure offers an alternative approach to implementing traditionally electronic circuits via metasurface implementation.  
+Title: Metasurfaces/implementation of logic gates using metasurfaces  
+Supervisor: Nikolaos Kantartzis  
+Advisory Committee: Dimitrios Karatzidis, Zacharias Zacharis  
+Key words: Metasurfaces, Dichroism, Graphene
